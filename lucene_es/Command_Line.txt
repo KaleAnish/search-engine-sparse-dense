@@ -1,0 +1,10 @@
+python -m scrapy crawl site_spider ^
+  -a start_urls=https://en.wikipedia.org/wiki/Portal:Science,https://science.nasa.gov/,https://www.ncbi.nlm.nih.gov/books/ ^
+  -a allowed_domains=en.wikipedia.org,science.nasa.gov,www.ncbi.nlm.nih.gov ^
+  -a byte_budget_mb=550 ^
+  -a min_text_chars=300 ^
+  -s DEPTH_LIMIT=10 ^
+  -s CONCURRENT_REQUESTS=48 ^
+  -s CONCURRENT_REQUESTS_PER_DOMAIN=16 ^
+  -s DOWNLOAD_DELAY=0.1 ^
+  -s AUTOTHROTTLE_ENABLED=False

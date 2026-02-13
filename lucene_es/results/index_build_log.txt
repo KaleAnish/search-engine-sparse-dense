@@ -1,0 +1,8 @@
+ES connected: DYLANTANGNZXTPC  version=9.3.0
+Input: ..\crawl_out\crawl_data_lucene.jsonl
+Total lines: 38336   Bad JSON lines skipped: 0
+Indexing: 38336  FAIL=[]
+Time seconds=56.87   docs/sec=674.11
+ES count=38336
+Wrote results\index_metrics.json
+Wrote results\index_build_log.txt

@@ -1,0 +1,39 @@
+{
+  "settings": {
+    "number_of_shards": 1,
+    "number_of_replicas": 0,
+    "analysis": {
+      "filter": {
+        "english_stop": { "type": "stop", "stopwords": "_english_" },
+        "english_stemmer": { "type": "stemmer", "language": "english" }
+      },
+      "analyzer": {
+        "my_english": {
+          "type": "custom",
+          "tokenizer": "standard",
+          "filter": ["lowercase", "english_stop", "english_stemmer"]
+        }
+      }
+    }
+  },
+  "mappings": {
+    "properties": {
+      "doc_id": { "type": "keyword" },
+      "url": { "type": "keyword" },
+      "domain": { "type": "keyword" },
+      "crawl_timestamp": { "type": "date" },
+
+      "title": {
+        "type": "text",
+        "analyzer": "my_english",
+        "fields": {
+          "raw": { "type": "keyword", "ignore_above": 256 }
+        }
+      },
+
+      "headings_text": { "type": "text", "analyzer": "my_english" },
+      "body_text": { "type": "text", "analyzer": "my_english" },
+      "all_text": { "type": "text", "analyzer": "my_english" }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "es_host": "http://localhost:9200",
+  "index": "ucr_pages",
+  "jsonl_path": "C:\\Users\\tangd\\OneDrive\\Desktop\\CS242 Group Project\\ucr_crawler\\crawl_out\\crawl_data_lucene.jsonl",
+  "total_lines": 38336,
+  "bad_json_lines_skipped": 0,
+  "docs_indexed_ok": 38336,
+  "docs_failed": [],
+  "time_seconds": 56.87,
+  "docs_per_second": 674.11,
+  "es_count": 38336,
+  "timestamp_utc": "2026-02-13T03:25:07Z"
+}
