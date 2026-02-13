@@ -1,0 +1,21 @@
+# big data outputs
+crawl_out/*.jsonl
+crawl_out/*.json
+crawl_out/**/*.jsonl
+crawl_out/**/*.json
+
+# elasticsearch local data/logs (if any)
+data/
+logs/
+*.log
+gc.log*
+hs_err_pid*.log
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# results can be kept if small; otherwise ignore
+# results/
